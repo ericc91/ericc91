@@ -18,5 +18,5 @@
 My commercial applications and client platforms are hosted in **private repositories** due to confidentiality and intellectual property agreements. You can see my consistent development activity in the contribution graph below.
 
 #### 📫 Connect with Me
-- **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/)
+- **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/eric-gutierrez91/)
 - **Location:** Miami, FL (Open to remote & local opportunities)
